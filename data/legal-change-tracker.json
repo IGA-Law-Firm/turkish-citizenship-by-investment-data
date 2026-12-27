@@ -1,0 +1,42 @@
+[
+  {
+    "record_id": "change-pension-circular-2026",
+    "dataset_id": "legal-change-tracker",
+    "research_module": "private-pension",
+    "topic": "Pension circular commencement",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-legal-changes",
+    "source_ids": [
+      "bes-circular"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-legal-changes--change-pension-circular-2026",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "change-threshold-pending",
+    "dataset_id": "legal-change-tracker",
+    "research_module": "route-comparison",
+    "topic": "2022 threshold and pension amendment",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-legal-changes",
+    "source_ids": [
+      "rg-5554"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-legal-changes--change-threshold-pending",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  }
+]

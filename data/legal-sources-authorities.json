@@ -1,0 +1,422 @@
+[
+  {
+    "source_id": "bes-circular",
+    "source_url": "https://cdn.egm.org.tr/sites/files/Bireysel_Emeklilik_Sistemi_Hakkinda_Genelge-3137.pdf",
+    "related_record_ids": [
+      "change-pension-circular-2026",
+      "pension-conformity-evidence",
+      "pension-fee-exclusion",
+      "pension-restrictions-clock",
+      "pension-single-contract"
+    ]
+  },
+  {
+    "source_id": "china-apostille",
+    "source_url": "https://istanbul.china-consulate.gov.cn/tur/lsfw/202310/t20231024_11167204.htm",
+    "related_record_ids": [
+      "apostille-cn"
+    ]
+  },
+  {
+    "source_id": "dask",
+    "source_url": "https://dask.gov.tr/tr/kanun",
+    "related_record_ids": [
+      "mandatory-insurance"
+    ]
+  },
+  {
+    "source_id": "fees-law-2025-amendment",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_MADDE%2FUNIVERSAL%2F2025%2F7566.pdf",
+    "related_record_ids": [
+      "title-fee"
+    ]
+  },
+  {
+    "source_id": "gib-gain",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2F2026_gayrimenkullerin_elden_cikarilmasi.pdf",
+    "related_record_ids": [
+      "capital-gains"
+    ]
+  },
+  {
+    "source_id": "gib-gain-2026-infographic",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2F2026_deger_artisi_kazanci.pdf",
+    "related_record_ids": [
+      "capital-gains"
+    ]
+  },
+  {
+    "source_id": "gib-property-tax",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2Femlak_ver_rehber_2025.pdf",
+    "related_record_ids": [
+      "property-tax"
+    ]
+  },
+  {
+    "source_id": "gib-rental",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2F2026_Kira_Geliri_info.pdf",
+    "related_record_ids": [
+      "rental-tax"
+    ]
+  },
+  {
+    "source_id": "gib-rental-2026",
+    "source_url": "https://gib.gov.tr/vergi-konulari/1_bireysel/9_kira_geliri/9",
+    "related_record_ids": [
+      "rental-tax"
+    ]
+  },
+  {
+    "source_id": "gib-rental-guide",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Ffileadmin%2Fbeyannamerehberi%2F2026%2F2026_Kira_Geliri.pdf",
+    "related_record_ids": [
+      "rental-tax"
+    ]
+  },
+  {
+    "source_id": "gib-title",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2Ftapuharci.pdf",
+    "related_record_ids": [
+      "title-fee"
+    ]
+  },
+  {
+    "source_id": "gib-title-fee-brochure",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2Fduyurular%2Ftapu%2Ftapubrosur1.pdf",
+    "related_record_ids": [
+      "title-fee"
+    ]
+  },
+  {
+    "source_id": "gib-vat",
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER%2FUNIVERSAL%2F2026%2Fkdv_genteb.pdf",
+    "related_record_ids": [
+      "vat-exemption",
+      "vat-payment-resale"
+    ]
+  },
+  {
+    "source_id": "hcch-apostille-handbook-scope",
+    "source_url": "https://assets.hcch.net/docs/a19ae90b-27bf-4596-b5ee-0140858abeaa.pdf#page=46",
+    "related_record_ids": [
+      "apostille-iran",
+      "apostille-malaysia"
+    ]
+  },
+  {
+    "source_id": "hcch-convention",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+    "related_record_ids": [
+      "apostille-bilateral-rule",
+      "apostille-scope-common"
+    ]
+  },
+  {
+    "source_id": "hcch-pk-objections",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/notifications/?csid=1466&disp=type",
+    "related_record_ids": [
+      "apostille-pk"
+    ]
+  },
+  {
+    "source_id": "hcch-status",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+    "related_record_ids": [
+      "apostille-ae",
+      "apostille-cn",
+      "apostille-eg",
+      "apostille-gb",
+      "apostille-jo",
+      "apostille-kw",
+      "apostille-lb",
+      "apostille-pk",
+      "apostille-sa",
+      "apostille-status-algeria",
+      "apostille-status-azerbaijan",
+      "apostille-status-bangladesh",
+      "apostille-status-kazakhstan",
+      "apostille-status-morocco",
+      "apostille-status-russian-federation",
+      "apostille-status-ukraine",
+      "apostille-status-uzbekistan",
+      "apostille-status-viet-nam",
+      "apostille-us"
+    ]
+  },
+  {
+    "source_id": "hcch-status-print-20261222",
+    "source_url": "https://www.hcch.net/en/instruments/conventions/statustable/print/?cid=41",
+    "related_record_ids": [
+      "apostille-iran",
+      "apostille-malaysia"
+    ]
+  },
+  {
+    "source_id": "hmb-bonds-current",
+    "source_url": "https://ms.hmb.gov.tr/uploads/2026/06/Istisnai-Vatandaslik-Edinimine-Iliskin-Usul-ve-Esaslar-dfca5f1dfdfe4b54.pdf",
+    "related_record_ids": [
+      "bond-bank-only-submission",
+      "bond-defect-deadline",
+      "bond-fx-sequence",
+      "bond-income-market-value",
+      "bond-instrument-scope",
+      "bond-notification-monitoring",
+      "bond-replacement-exception",
+      "doc-bond-conformity-file"
+    ]
+  },
+  {
+    "source_id": "labour-employment",
+    "source_url": "https://calismaizni.csgb.gov.tr/tr/genel-bilgi/istisnai-turk-vatandasligi/",
+    "related_record_ids": [
+      "employment-conformity-timing",
+      "employment-continuity-assessment"
+    ]
+  },
+  {
+    "source_id": "nvi-citizenship-faq",
+    "source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri/",
+    "related_record_ids": [
+      "poa-property"
+    ]
+  },
+  {
+    "source_id": "nvi-vat4",
+    "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/Formlar/Vatandaslik/Vat4_Istisnai_Olarak_Kazanma.pdf",
+    "related_record_ids": [
+      "doc-application-form",
+      "doc-birth-family",
+      "doc-child-consent",
+      "doc-form-integrity",
+      "doc-marital-status",
+      "doc-missing-birth",
+      "doc-passport",
+      "doc-photos",
+      "doc-receipt"
+    ]
+  },
+  {
+    "source_id": "official-00848c50a85242f1",
+    "source_url": "https://nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/yabanci-yatirimcilarin-istisnai-olarak-turk-vatandasligini-kazanmalarina-iliskin-usul-ve-esaslar.pdf",
+    "related_record_ids": [
+      "investment-citizenship-application-stages",
+      "investment-continuing-compliance"
+    ]
+  },
+  {
+    "source_id": "official-21163d5144383f74",
+    "source_url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6502.htm",
+    "related_record_ids": [
+      "new-build-delivery-security",
+      "prepaid-housing-contract-form",
+      "reservation-payment-nature"
+    ]
+  },
+  {
+    "source_id": "official-2f6af5aaca617428",
+    "source_url": "https://koop.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor",
+    "related_record_ids": [
+      "secure-payment-system"
+    ]
+  },
+  {
+    "source_id": "official-50ae73dc698b10a2",
+    "source_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T7/WebOnergeMetni/567ea628-ef49-4973-8c2d-eb6c608dd0bb.pdf#page=1",
+    "related_record_ids": [
+      "citizenship-count-2018-2024"
+    ]
+  },
+  {
+    "source_id": "official-59bfd92acda82670",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6098.htm",
+    "related_record_ids": [
+      "reservation-payment-nature",
+      "tenanted-property-purchase"
+    ]
+  },
+  {
+    "source_id": "official-6e19a258ccd1430a",
+    "source_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=2010139&MevzuatTertip=5&MevzuatTur=21",
+    "related_record_ids": [
+      "prepaid-housing-contract-form"
+    ]
+  },
+  {
+    "source_id": "official-81b0ffeb86b09948",
+    "source_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T7/WebOnergeMetni/98f20de2-3ec1-481d-af0b-2195c2a6a260.pdf#page=1",
+    "related_record_ids": [
+      "citizenship-count-2018-2024"
+    ]
+  },
+  {
+    "source_id": "official-854f43e6d27e4737",
+    "source_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=24645&MevzuatTertip=5&MevzuatTur=7",
+    "related_record_ids": [
+      "secure-payment-system"
+    ]
+  },
+  {
+    "source_id": "official-906d5b44e150062b",
+    "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/8c4b805d-d942-49ad-83cf-d92f856b7e55/Turk_Vatandasligi_Kanununun_Uygulanmasina_%C4%B0liskin_Yonetmelik_Kapsaminda_Turkiye_Cumhuriyet_Merkez_Bankasina_Yapilacak_Doviz_Satisina_%C4%B0liskin_Uygulama_Talimati.pdf?CACHEID=ROOTWORKSPACE-8c4b805d-d942-49ad-83cf-d92f856b7e55-nYraJMj&MOD=AJPERES",
+    "related_record_ids": [
+      "secure-payment-system"
+    ]
+  },
+  {
+    "source_id": "official-9933f465903b9bb6",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5901.htm",
+    "related_record_ids": [
+      "investment-citizenship-application-stages",
+      "investment-continuing-compliance"
+    ]
+  },
+  {
+    "source_id": "official-daf6022dbcc08389",
+    "source_url": "https://ticaret.gov.tr/data/6b0d5ba6269de175dcc61f7f/Tasinmaz_Guvenli_Odeme_Sistemi_Rehberi.pdf",
+    "related_record_ids": [
+      "secure-payment-system"
+    ]
+  },
+  {
+    "source_id": "pk-authority",
+    "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=1179",
+    "related_record_ids": [
+      "apostille-pk"
+    ]
+  },
+  {
+    "source_id": "reg-current",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
+    "related_record_ids": [
+      "comparison-procedural-dimensions",
+      "doc-application-form",
+      "doc-birth-family",
+      "doc-child-bereavement",
+      "doc-child-consent",
+      "doc-child-divorce",
+      "doc-child-outside-marriage",
+      "doc-marital-status",
+      "doc-missing-birth",
+      "doc-passport",
+      "doc-photos",
+      "doc-receipt",
+      "doc-unavailable-ministry",
+      "regulator-transfer-scope",
+      "route-bank-deposit",
+      "route-employment",
+      "route-fixed-capital",
+      "route-fx-operation",
+      "route-government-bonds",
+      "route-investment-funds",
+      "route-private-pension",
+      "route-real-estate"
+    ]
+  },
+  {
+    "source_id": "rg-5554",
+    "source_url": "https://www.resmigazete.gov.tr/eskiler/2022/05/20220513-20.pdf",
+    "related_record_ids": [
+      "change-threshold-pending"
+    ]
+  },
+  {
+    "source_id": "sa-authority",
+    "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=1173",
+    "related_record_ids": [
+      "apostille-sa"
+    ]
+  },
+  {
+    "source_id": "spk-procedure",
+    "source_url": "https://spk.gov.tr/yatirimcilar/yabancilarin-yatirim-yapmak-suretiyle-istisnai-turk-vatandasligi-kazanimi",
+    "related_record_ids": [
+      "fund-conformity-file",
+      "fund-monitoring-encumbrance",
+      "fund-value-and-disposal"
+    ]
+  },
+  {
+    "source_id": "step2-eg-mfa",
+    "source_url": "https://www.mfa.gov.eg/ar/ratificationoffices/authenticationprocedure",
+    "related_record_ids": [
+      "apostille-eg"
+    ]
+  },
+  {
+    "source_id": "step2-jo-mfa",
+    "source_url": "https://www.mfa.gov.jo/Content/FAQ",
+    "related_record_ids": [
+      "apostille-jo"
+    ]
+  },
+  {
+    "source_id": "step2-lb-mfa",
+    "source_url": "https://www.mfa.gov.lb/arabic/ministry-services/confirmations",
+    "related_record_ids": [
+      "apostille-lb"
+    ]
+  },
+  {
+    "source_id": "step2-nvi-authentication",
+    "source_url": "https://nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/nufusislemleri/081021-tarihli-nufus_mevzuatinin_uygulanmasina_iliskin_aciklamalar.pdf",
+    "related_record_ids": [
+      "apostille-eg",
+      "apostille-jo",
+      "apostille-lb"
+    ]
+  },
+  {
+    "source_id": "tkgm-2024-page",
+    "source_url": "https://tkgm.gov.tr/yabanci-isler-dairesi-baskanligi/haberler/turk-vatandasligi-kanunu-uygulama-yonetmeligi-hk-20244-sayili-genelge",
+    "related_record_ids": [
+      "ttb-electronic-delivery"
+    ]
+  },
+  {
+    "source_id": "tkgm-circular",
+    "source_url": "https://cms-api.tkgm.gov.tr/media-library/f25110991d7a48f6b1b972d593dd78ee.pdf",
+    "related_record_ids": [
+      "noncitizenship-valuation-scope",
+      "ttb-electronic-delivery",
+      "valuation-exceptions"
+    ]
+  },
+  {
+    "source_id": "tkgm-guide",
+    "source_url": "https://cms-api.tkgm.gov.tr/media-library/b9463be4696e4f83828ea22e321a85ff.pdf",
+    "related_record_ids": [
+      "acquisition-before-citizenship",
+      "annotation-resale",
+      "combine-title",
+      "combined-value",
+      "dab-payment",
+      "doc-property-undertaking-poa",
+      "encumbrances",
+      "hypothetical-amount-cap",
+      "hypothetical-promise-shortfall",
+      "locations-documents",
+      "ownership-individual",
+      "poa-property",
+      "prior-use",
+      "promise-combination",
+      "promise-registered-owner",
+      "property-types",
+      "seller-history",
+      "valuation-confirmation"
+    ]
+  },
+  {
+    "source_id": "uk-authority",
+    "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=352",
+    "related_record_ids": [
+      "apostille-gb"
+    ]
+  },
+  {
+    "source_id": "us-authority",
+    "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=353",
+    "related_record_ids": [
+      "apostille-us"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "record_id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "dataset_id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "research_module": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "topic": {
+        "type": "string",
+        "minLength": 1
+      },
+      "jurisdiction": {
+        "const": "TR"
+      },
+      "language": {
+        "const": "en"
+      },
+      "source_dataset_id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "uniqueItems": true,
+        "minItems": 1
+      },
+      "website_record_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://igalawfirm\\.com/en/legal-data-center/#[a-z0-9-]+$"
+      },
+      "last_source_checked": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "record_publication_date": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "record_version": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+      },
+      "dataset_version": {
+        "const": "4.0.0"
+      },
+      "rights_status": {
+        "const": "index-metadata-only"
+      },
+      "legal_review_status": {
+        "const": "unconfirmed-for-release"
+      },
+      "information_status": {
+        "const": "index-only"
+      }
+    },
+    "required": [
+      "record_id",
+      "dataset_id",
+      "research_module",
+      "topic",
+      "jurisdiction",
+      "language",
+      "source_dataset_id",
+      "source_ids",
+      "website_record_url",
+      "last_source_checked",
+      "record_publication_date",
+      "record_version",
+      "dataset_version",
+      "rights_status",
+      "legal_review_status",
+      "information_status"
+    ],
+    "additionalProperties": false
+  }
+}

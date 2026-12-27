@@ -1,0 +1,282 @@
+[
+  {
+    "record_id": "acquisition-before-citizenship",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Acquisition eligibility comes first",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--acquisition-before-citizenship",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "annotation-resale",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Restriction and resale",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--annotation-resale",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "combine-title",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Multiple completed purchases",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--combine-title",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "combined-value",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Combined value",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--combined-value",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "encumbrances",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Encumbrances",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--encumbrances",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "hypothetical-amount-cap",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Hypothetical: price is not qualifying value",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--hypothetical-amount-cap",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "hypothetical-promise-shortfall",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Hypothetical: sale plus promise shortfall",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--hypothetical-promise-shortfall",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "locations-documents",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Different offices and missing documents",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--locations-documents",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "ownership-individual",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Personal ownership",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--ownership-individual",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "prior-use",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Previous citizenship use",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--prior-use",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "promise-combination",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Promise-of-sale limits",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "multiple-property-citizenship",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--promise-combination",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "promise-registered-owner",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Can a promise of another promise qualify?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--promise-registered-owner",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "property-types",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Property type",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--property-types",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "seller-history",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Seller and title history",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-property-eligibility",
+    "source_ids": [
+      "tkgm-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--seller-history",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  }
+]

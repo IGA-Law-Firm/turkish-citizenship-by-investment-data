@@ -1,0 +1,167 @@
+[
+  {
+    "record_id": "capital-gains",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "Disposal gains",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "gib-gain",
+      "gib-gain-2026-infographic"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--capital-gains",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "mandatory-insurance",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "Mandatory earthquake insurance",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "dask"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--mandatory-insurance",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "pension-fee-exclusion",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "private-pension",
+    "topic": "Pension entry and management deductions",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "bes-circular"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--pension-fee-exclusion",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "property-tax",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "Recurring property tax",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "gib-property-tax"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--property-tax",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "rental-tax",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "Rental taxation",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "gib-rental",
+      "gib-rental-2026",
+      "gib-rental-guide"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--rental-tax",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "title-fee",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "Title transfer fee",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "fees-law-2025-amendment",
+      "gib-title",
+      "gib-title-fee-brochure"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--title-fee",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "vat-exemption",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "Conditional VAT exemption",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "gib-vat"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--vat-exemption",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "vat-payment-resale",
+    "dataset_id": "investment-costs-taxes",
+    "research_module": "property-costs",
+    "topic": "VAT payment and early resale",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "property-costs-and-taxes",
+    "source_ids": [
+      "gib-vat"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#property-costs-and-taxes--vat-payment-resale",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  }
+]

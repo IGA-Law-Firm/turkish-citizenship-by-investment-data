@@ -1,0 +1,529 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [
+    {
+      "url": "../../data/citizenship-investment-routes.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/real-estate-citizenship-eligibility.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/property-payment-transaction-rules.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/investment-costs-taxes.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/citizenship-documentation.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/legal-change-tracker.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/citizenship-real-estate-statistics.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "record_id",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "research_module",
+            "datatype": "string"
+          },
+          {
+            "name": "topic",
+            "datatype": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "datatype": "string"
+          },
+          {
+            "name": "language",
+            "datatype": "string"
+          },
+          {
+            "name": "source_dataset_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_ids",
+            "datatype": "string"
+          },
+          {
+            "name": "website_record_url",
+            "datatype": "string"
+          },
+          {
+            "name": "last_source_checked",
+            "datatype": "date"
+          },
+          {
+            "name": "record_publication_date",
+            "datatype": "date"
+          },
+          {
+            "name": "record_version",
+            "datatype": "string"
+          },
+          {
+            "name": "dataset_version",
+            "datatype": "string"
+          },
+          {
+            "name": "rights_status",
+            "datatype": "string"
+          },
+          {
+            "name": "legal_review_status",
+            "datatype": "string"
+          },
+          {
+            "name": "information_status",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "record_id"
+      }
+    },
+    {
+      "url": "../../data/legal-sources-authorities.csv",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "source_id",
+            "datatype": "string"
+          },
+          {
+            "name": "source_url",
+            "datatype": "string"
+          },
+          {
+            "name": "related_record_ids",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "source_id"
+      }
+    }
+  ]
+}

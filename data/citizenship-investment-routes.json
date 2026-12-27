@@ -1,0 +1,503 @@
+[
+  {
+    "record_id": "bond-bank-only-submission",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "Can an investor apply directly to Treasury?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-bank-only-submission",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "bond-defect-deadline",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "What happens if the Treasury file is incomplete?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-defect-deadline",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "bond-fx-sequence",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "When must converted funds be invested?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-fx-sequence",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "bond-income-market-value",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "Do market losses or income payments break the condition?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-income-market-value",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "bond-instrument-scope",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "Which borrowing instruments are covered?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-instrument-scope",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "bond-notification-monitoring",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "How are adverse changes monitored?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-notification-monitoring",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "bond-replacement-exception",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "May the investor replace a borrowing instrument?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "hmb-bonds-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--bond-replacement-exception",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "comparison-procedural-dimensions",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "route-comparison",
+    "topic": "Compare restrictions, not predicted returns",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "investment-route-comparison",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#investment-route-comparison--comparison-procedural-dimensions",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "employment-conformity-timing",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "employment",
+    "topic": "What timing applies to the employment conformity file?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "labour-employment"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--employment-conformity-timing",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "employment-continuity-assessment",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "employment",
+    "topic": "Which employment continuity is examined?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "labour-employment"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--employment-continuity-assessment",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.4.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "fund-conformity-file",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "investment-funds",
+    "topic": "Fund conformity application",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "spk-procedure"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--fund-conformity-file",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "fund-monitoring-encumbrance",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "investment-funds",
+    "topic": "Fund restrictions and monitoring",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "spk-procedure"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--fund-monitoring-encumbrance",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "fund-value-and-disposal",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "investment-funds",
+    "topic": "Fund value changes and voluntary disposal",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "spk-procedure"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--fund-value-and-disposal",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "investment-continuing-compliance",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "route-comparison",
+    "topic": "Continued compliance with investment conditions",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-intelligence",
+    "source_ids": [
+      "official-00848c50a85242f1",
+      "official-9933f465903b9bb6"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#investment-continuing-compliance",
+    "last_source_checked": null,
+    "record_publication_date": null,
+    "record_version": null,
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "pension-conformity-evidence",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "private-pension",
+    "topic": "Pension conformity evidence",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "bes-circular"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--pension-conformity-evidence",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "pension-restrictions-clock",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "private-pension",
+    "topic": "Pension holding clock and transfers",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "bes-circular"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--pension-restrictions-clock",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "pension-single-contract",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "private-pension",
+    "topic": "Pension contract and permitted funds",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "bes-circular"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--pension-single-contract",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "regulator-transfer-scope",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "route-comparison",
+    "topic": "Can an investment route be changed?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--regulator-transfer-scope",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-bank-deposit",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "bank-deposit",
+    "topic": "Bank deposit",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-bank-deposit",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-employment",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "employment",
+    "topic": "Employment creation",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-employment",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-fixed-capital",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "fixed-capital",
+    "topic": "Fixed capital",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-fixed-capital",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-government-bonds",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "government-bonds",
+    "topic": "Government bonds",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-government-bonds",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-investment-funds",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "investment-funds",
+    "topic": "Eligible investment funds",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-investment-funds",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-private-pension",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "private-pension",
+    "topic": "Private pension",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-private-pension",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  },
+  {
+    "record_id": "route-real-estate",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "real-estate",
+    "topic": "Real estate",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-investment-requirements",
+    "source_ids": [
+      "reg-current"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-real-estate",
+    "last_source_checked": "2026-11-26",
+    "record_publication_date": "2026-12-01",
+    "record_version": "0.3.0",
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  }
+]

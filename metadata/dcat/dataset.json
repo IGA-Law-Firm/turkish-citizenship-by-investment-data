@@ -1,0 +1,126 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "dcat:Dataset",
+  "dct:title": "Turkish Citizenship by Investment and Real Estate Legal Data",
+  "dct:source": {
+    "@id": "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json"
+  },
+  "dcat:version": "0.1.0",
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/citizenship-investment-routes.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/citizenship-investment-routes.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/real-estate-citizenship-eligibility.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/real-estate-citizenship-eligibility.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/property-payment-transaction-rules.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/property-payment-transaction-rules.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/investment-costs-taxes.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/investment-costs-taxes.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/citizenship-documentation.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/citizenship-documentation.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/legal-change-tracker.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/legal-change-tracker.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/citizenship-real-estate-statistics.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/citizenship-real-estate-statistics.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/legal-sources-authorities.json"
+      },
+      "dcat:mediaType": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "data/legal-sources-authorities.csv"
+      },
+      "dcat:mediaType": "text/csv"
+    }
+  ]
+}

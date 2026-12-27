@@ -1,0 +1,109 @@
+{
+  "name": "turkish-citizenship-investment-data",
+  "title": "Turkish Citizenship by Investment and Real Estate Legal Data",
+  "version": "0.1.0",
+  "resources": [
+    {
+      "name": "citizenship-investment-routes-json",
+      "path": "data/citizenship-investment-routes.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "citizenship-investment-routes-csv",
+      "path": "data/citizenship-investment-routes.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "real-estate-citizenship-eligibility-json",
+      "path": "data/real-estate-citizenship-eligibility.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "real-estate-citizenship-eligibility-csv",
+      "path": "data/real-estate-citizenship-eligibility.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "property-payment-transaction-rules-json",
+      "path": "data/property-payment-transaction-rules.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "property-payment-transaction-rules-csv",
+      "path": "data/property-payment-transaction-rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "investment-costs-taxes-json",
+      "path": "data/investment-costs-taxes.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "investment-costs-taxes-csv",
+      "path": "data/investment-costs-taxes.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "citizenship-documentation-json",
+      "path": "data/citizenship-documentation.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "citizenship-documentation-csv",
+      "path": "data/citizenship-documentation.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "legal-change-tracker-json",
+      "path": "data/legal-change-tracker.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "legal-change-tracker-csv",
+      "path": "data/legal-change-tracker.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "citizenship-real-estate-statistics-json",
+      "path": "data/citizenship-real-estate-statistics.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "citizenship-real-estate-statistics-csv",
+      "path": "data/citizenship-real-estate-statistics.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "legal-sources-authorities-json",
+      "path": "data/legal-sources-authorities.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "legal-sources-authorities-csv",
+      "path": "data/legal-sources-authorities.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IGA Legal Data Center record index",
+      "path": "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json"
+    }
+  ]
+}

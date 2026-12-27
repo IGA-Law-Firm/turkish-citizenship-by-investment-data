@@ -1,0 +1,28 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts/validate"))
+import check
+
+class IndexTests(unittest.TestCase):
+    def setUp(self):
+        self.schema=check.read("schemas/records.json")
+        self.row=check.read("data/citizenship-investment-routes.json")[0]
+
+    def test_reject_invalid_records(self):
+        for key, value in [("last_source_checked","2026-02-30"),("record_id",""),("language","tr"),
+                           ("source_ids",[]),("rights_status","unrestricted"),("factual_summary","unexpected")]:
+            with self.subTest(field=key), self.assertRaises(ValueError):
+                check.validate([dict(self.row,**{key:value})],self.schema,"record")
+
+    def test_missing_required_field(self):
+        del self.row["record_id"]
+        with self.assertRaises(ValueError):
+            check.validate([self.row],self.schema,"record")
+
+    def test_source_consistency(self):
+        check.check_data()
+
+    def test_metadata(self):
+        check.check_metadata()

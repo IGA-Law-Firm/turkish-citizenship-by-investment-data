@@ -1,0 +1,131 @@
+{
+  "bank-deposit": [
+    "route-bank-deposit"
+  ],
+  "employment": [
+    "employment-conformity-timing",
+    "employment-continuity-assessment",
+    "route-employment"
+  ],
+  "fixed-capital": [
+    "route-fixed-capital"
+  ],
+  "foreign-exchange": [
+    "dab-payment",
+    "route-fx-operation"
+  ],
+  "government-bonds": [
+    "bond-bank-only-submission",
+    "bond-defect-deadline",
+    "bond-fx-sequence",
+    "bond-income-market-value",
+    "bond-instrument-scope",
+    "bond-notification-monitoring",
+    "bond-replacement-exception",
+    "doc-bond-conformity-file",
+    "route-government-bonds"
+  ],
+  "international-documents": [
+    "apostille-ae",
+    "apostille-bilateral-rule",
+    "apostille-cn",
+    "apostille-eg",
+    "apostille-gb",
+    "apostille-iran",
+    "apostille-jo",
+    "apostille-kw",
+    "apostille-lb",
+    "apostille-malaysia",
+    "apostille-pk",
+    "apostille-sa",
+    "apostille-scope-common",
+    "apostille-status-algeria",
+    "apostille-status-azerbaijan",
+    "apostille-status-bangladesh",
+    "apostille-status-kazakhstan",
+    "apostille-status-morocco",
+    "apostille-status-russian-federation",
+    "apostille-status-ukraine",
+    "apostille-status-uzbekistan",
+    "apostille-status-viet-nam",
+    "apostille-us",
+    "doc-application-form",
+    "doc-birth-family",
+    "doc-child-bereavement",
+    "doc-child-consent",
+    "doc-child-divorce",
+    "doc-child-outside-marriage",
+    "doc-form-integrity",
+    "doc-marital-status",
+    "doc-missing-birth",
+    "doc-passport",
+    "doc-photos",
+    "doc-property-undertaking-poa",
+    "doc-receipt",
+    "doc-unavailable-ministry",
+    "poa-property"
+  ],
+  "investment-funds": [
+    "fund-conformity-file",
+    "fund-monitoring-encumbrance",
+    "fund-value-and-disposal",
+    "route-investment-funds"
+  ],
+  "multiple-property": [
+    "combine-title",
+    "combined-value",
+    "hypothetical-amount-cap",
+    "hypothetical-promise-shortfall",
+    "locations-documents",
+    "ownership-individual",
+    "promise-combination"
+  ],
+  "private-pension": [
+    "change-pension-circular-2026",
+    "pension-conformity-evidence",
+    "pension-fee-exclusion",
+    "pension-restrictions-clock",
+    "pension-single-contract",
+    "route-private-pension"
+  ],
+  "property-costs": [
+    "capital-gains",
+    "mandatory-insurance",
+    "property-tax",
+    "rental-tax",
+    "title-fee",
+    "vat-exemption",
+    "vat-payment-resale"
+  ],
+  "property-eligibility": [
+    "acquisition-before-citizenship",
+    "annotation-resale",
+    "encumbrances",
+    "prior-use",
+    "promise-registered-owner",
+    "property-types",
+    "seller-history"
+  ],
+  "real-estate": [
+    "new-build-delivery-security",
+    "prepaid-housing-contract-form",
+    "reservation-payment-nature",
+    "route-real-estate",
+    "secure-payment-system",
+    "tenanted-property-purchase"
+  ],
+  "route-comparison": [
+    "change-threshold-pending",
+    "citizenship-count-2018-2024",
+    "comparison-procedural-dimensions",
+    "investment-citizenship-application-stages",
+    "investment-continuing-compliance",
+    "regulator-transfer-scope"
+  ],
+  "valuation": [
+    "noncitizenship-valuation-scope",
+    "ttb-electronic-delivery",
+    "valuation-confirmation",
+    "valuation-exceptions"
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "record_id": "citizenship-count-2018-2024",
+    "dataset_id": "citizenship-real-estate-statistics",
+    "research_module": "route-comparison",
+    "topic": "Exceptional citizenship by investment, 2018–2024",
+    "jurisdiction": "TR",
+    "language": "en",
+    "source_dataset_id": "citizenship-statistics",
+    "source_ids": [
+      "official-50ae73dc698b10a2",
+      "official-81b0ffeb86b09948"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-count-2018-2024",
+    "last_source_checked": null,
+    "record_publication_date": null,
+    "record_version": null,
+    "dataset_version": "4.0.0",
+    "rights_status": "index-metadata-only",
+    "legal_review_status": "unconfirmed-for-release",
+    "information_status": "index-only"
+  }
+]

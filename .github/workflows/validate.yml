@@ -1,0 +1,16 @@
+name: Validate research index
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -B scripts/validate/check.py
+      - run: python3 -B -m unittest discover tests
+      - run: sha256sum -c SHA256SUMS
