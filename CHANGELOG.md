@@ -1,6 +1,6 @@
 # Changes
 
-## 0.2.0 — private candidate
+## 0.2.0 — 27 December 2026
 
 Added eight dated source checks, a 47-link access log and four supplementary references. Documented conflicting secure payment guidance and updated citation metadata for the repository. Original records and source identifiers remain stable.
 

@@ -5,4 +5,5 @@ type: dataset
 authors:
   - name: "IGA Law Firm"
 version: "0.2.0"
+date-released: 2026-12-27
 url: "https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data"

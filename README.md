@@ -1,8 +1,8 @@
 # Turkish Citizenship by Investment and Real Estate Legal Data
 
-Open legal research and structured data on Turkish citizenship by investment, real estate investment, and investor residence permits. Maintained by IGA Law Firm.
+Open legal research and structured data on Turkish citizenship by investment and real estate transactions. Maintained by IGA Law Firm.
 
-This repository contains an English research index derived from the [IGA Legal Data Center](https://igalawfirm.com/en/legal-data-center/#ldc-open-data). The first candidate covers 101 records in 14 research modules and 47 official source links. Standalone residence permit research is outside this version. Follow the record links for context and check applicable law before acting.
+This English research index draws on the [IGA Legal Data Center](https://igalawfirm.com/en/legal-data-center/#ldc-open-data). Version 0.2.0 covers 101 records in 14 research modules and 47 original source links. Follow the record links for context and check applicable law before acting.
 
 ## Browse the data
 
@@ -21,8 +21,8 @@ For example, find `dab-payment` in payments and transactions. Follow its `websit
 
 ## Using the index
 
-Read [the dictionary](DATA_DICTIONARY.md) and [rights statement](RIGHTS.md). Each JSON array in `data/` has a CSV counterpart. Join on `record_id`; use the reference table to locate source links. The [coverage map](documentation/data-coverage/collections.md) distinguishes records from reference pointers. The [methodology](METHODOLOGY.md) describes selection and reproducibility.
+Read [the dictionary](DATA_DICTIONARY.md) and [rights statement](RIGHTS.md). Each JSON array in `data/` has a CSV counterpart. Join on `record_id` and use the reference table to locate source links. The [coverage map](documentation/data-coverage/collections.md) distinguishes records from reference pointers. The [methodology](METHODOLOGY.md) describes selection and reproducibility.
 
-Run `python3 scripts/validate/check.py` and `python3 -m unittest discover tests`. Run `python3 scripts/export/build.py PATH_TO_LDC_DISTRIBUTION` on a clean working copy to reproduce the export from the pinned original files. Use [the source citation](CITATION.cff) for the original index. See [limitations](LIMITATIONS.md) before reuse.
+Run `python3 scripts/validate/check.py` and `python3 -m unittest discover tests`. Run `python3 scripts/export/build.py PATH_TO_LDC_DISTRIBUTION` on a clean working copy to reproduce the export from the pinned original files. Use [the repository citation](CITATION.cff) and [source citation instructions](documentation/citation.md). See [limitations](LIMITATIONS.md) before reuse.
 
-The [source review](documentation/source-review.md) documents eight new evidence checks, five links requiring a fresh access check and the secure payment discrepancy. The research release requires documented approval. Source version 4.0.0 is independent of candidate version 0.2.0. See the [manifest](release-manifest.json) and [checksums](SHA256SUMS).
+The [source review](documentation/source-review.md) documents eight new evidence checks, five links requiring a fresh access check and the secure payment discrepancy. Repository version 0.2.0 uses LDC version 4.0.0. See the [manifest](release-manifest.json) and [checksums](SHA256SUMS).

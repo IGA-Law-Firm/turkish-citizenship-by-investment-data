@@ -1,6 +1,10 @@
 # Citation
 
-Cite the published source for this projection. For individual entries add the stable record ID and its canonical link.
+Cite the repository version and the published source for this projection. For individual entries add the stable record ID and its canonical link.
+
+IGA Law Firm. (2026). *Turkish Citizenship by Investment and Real Estate Legal Data* (Version 0.2.0) [Data set]. GitHub. https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data/releases/tag/v0.2.0
+
+## Original index
 
 APA
 

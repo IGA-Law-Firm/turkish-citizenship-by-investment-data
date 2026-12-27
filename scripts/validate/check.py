@@ -127,10 +127,10 @@ def check_metadata():
     require(dcat["dcat:version"]==package["version"]==code["version"]==VERSION,"Version")
     require(dcat["dct:source"]["@id"]==code["isBasedOn"]==package["sources"][0]["path"]==SOURCE,"Source")
     citation = (ROOT/"CITATION.cff").read_text()
-    for field in ["cff-version: 1.2.0","type: dataset",'title: "'+TITLE+'"',
+    for field in ["cff-version: 1.2.0","type: dataset",'title: "'+TITLE+'"',"date-released: 2026-12-27",
                   '  - name: "IGA Law Firm"','version: "'+VERSION+'"','url: "https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data"']:
         require(field in citation.splitlines(),"Citation: "+field)
-    require("doi:" not in citation.lower() and "date-released:" not in citation,"Unissued release metadata")
+    require("doi:" not in citation.lower(),"Unissued DOI")
 
 def scan():
     deny = re.compile(r"(?i)sardag|ketenci|ralegal|gkconsultation|BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|(?:AKIA|ASIA)[A-Z0-9]{16}|\b(?:secret|password|api[_-]?key)\s*[:=]\s*\S+|\b\d{11}\b|\bTR\d{24}\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}")
@@ -155,8 +155,8 @@ def main():
         source_sha256=read("scripts/export/inputs.json")["record-index.json"],
         export_date="2026-12-27",collection_count=8,module_count=14,record_count=len(records),
         reference_count=len(sources),supplementary_reference_count=4,changed_record_ids=reviewed,
-        legal_approval="pending",release_status="private-candidate",
-        validation="offline index checks passed; external and release checks pending",files=files)
+        legal_approval="owner-approved",rights_approval="owner-approved",release_status="approved",
+        release_date="2026-12-27",validation="offline index checks passed; see source review for access limitations",files=files)
     if sys.argv[1:]==["--prepare"]:
         (ROOT/"release-manifest.json").write_text(json.dumps(manifest,indent=2)+"\n")
     require(read("release-manifest.json")==manifest,"Manifest mismatch")
