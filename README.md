@@ -25,4 +25,4 @@ Read [the dictionary](DATA_DICTIONARY.md) and [rights statement](RIGHTS.md). Eac
 
 Run `python3 scripts/validate/check.py` and `python3 -m unittest discover tests`. Run `python3 scripts/export/build.py PATH_TO_LDC_DISTRIBUTION` on a clean working copy to reproduce the export from the pinned original files. Use [the source citation](CITATION.cff) for the original index. See [limitations](LIMITATIONS.md) before reuse.
 
-The research release requires documented approval. Source version 4.0.0 is independent of candidate version 0.1.0. See the [manifest](release-manifest.json) and [checksums](SHA256SUMS).
+The [source review](documentation/source-review.md) documents eight new evidence checks, five links requiring a fresh access check and the secure payment discrepancy. The research release requires documented approval. Source version 4.0.0 is independent of candidate version 0.2.0. See the [manifest](release-manifest.json) and [checksums](SHA256SUMS).

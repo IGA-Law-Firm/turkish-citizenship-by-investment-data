@@ -13,7 +13,7 @@ Identifiers are case-sensitive strings. All dates use ISO 8601 calendar days. JS
 | source_dataset_id | Original LDC cluster |
 | source_ids | Linked official reference IDs |
 | website_record_url | Canonical page and record fragment |
-| last_source_checked | Source-supplied verification date or null |
+| last_source_checked | Source-supplied date for 93 entries. For eight entries, the date of the evidence review described in metadata/source-review/records.json. This date can reflect archived material or official excerpts. |
 | record_publication_date | LDC publication date or null |
 | record_version | Source record version or null |
 | dataset_version | Source index version, 4.0.0 |

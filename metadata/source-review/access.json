@@ -1,0 +1,331 @@
+[
+  {
+    "source_id": "bes-circular",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "china-apostille",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "text/html",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "dask",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "fees-law-2025-amendment",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-gain",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-gain-2026-infographic",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-property-tax",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-rental",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-rental-2026",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "text/html",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-rental-guide",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-title",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-title-fee-brochure",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "gib-vat",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "hcch-apostille-handbook-scope",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "application/pdf",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "hcch-convention",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "hcch-pk-objections",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "hcch-status",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "hcch-status-print-20261222",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "hmb-bonds-current",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "labour-employment",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "text/html",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "nvi-citizenship-faq",
+    "checked_on": "2026-12-27",
+    "http_status": 500,
+    "web_reader": "inaccessible",
+    "availability": "recheck-required"
+  },
+  {
+    "source_id": "nvi-vat4",
+    "checked_on": "2026-12-27",
+    "http_status": 500,
+    "web_reader": "inaccessible",
+    "availability": "recheck-required"
+  },
+  {
+    "source_id": "official-00848c50a85242f1",
+    "checked_on": "2026-12-27",
+    "http_status": 500,
+    "web_reader": "inaccessible",
+    "availability": "recheck-required"
+  },
+  {
+    "source_id": "official-21163d5144383f74",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "official-2f6af5aaca617428",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "text/html",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "official-50ae73dc698b10a2",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "official-59bfd92acda82670",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "official-6e19a258ccd1430a",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "official-81b0ffeb86b09948",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "official-854f43e6d27e4737",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "official-906d5b44e150062b",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "official-9933f465903b9bb6",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "official-daf6022dbcc08389",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "pk-authority",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "reg-current",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "application/pdf",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "rg-5554",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "application/pdf",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "sa-authority",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "spk-procedure",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "text/html",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "step2-eg-mfa",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "step2-jo-mfa",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "step2-lb-mfa",
+    "checked_on": "2026-12-27",
+    "http_status": null,
+    "web_reader": "inaccessible",
+    "availability": "recheck-required"
+  },
+  {
+    "source_id": "step2-nvi-authentication",
+    "checked_on": "2026-12-27",
+    "http_status": 500,
+    "web_reader": "inaccessible",
+    "availability": "recheck-required"
+  },
+  {
+    "source_id": "tkgm-2024-page",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "text/html",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "tkgm-circular",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "inaccessible",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "tkgm-guide",
+    "checked_on": "2026-12-27",
+    "http_status": 200,
+    "web_reader": "inaccessible",
+    "availability": "http-retrieved"
+  },
+  {
+    "source_id": "uk-authority",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  },
+  {
+    "source_id": "us-authority",
+    "checked_on": "2026-12-27",
+    "http_status": 403,
+    "web_reader": "text/html",
+    "availability": "web-reader-retrieved"
+  }
+]

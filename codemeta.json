@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Turkish Citizenship by Investment and Real Estate Legal Data",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "isBasedOn": "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json",
   "inLanguage": "en",
   "description": "An English index of legal research and linked sources."

@@ -1,0 +1,82 @@
+[
+  {
+    "record_id": "secure-payment-system",
+    "source_review_date": "2026-12-27",
+    "scope": "Additional Article 1(1)–(2), Provisional Article 1(10), Ministry launch notice and TKGM instruction",
+    "status": "implementation-conflict",
+    "source_ids": [
+      "official-2f6af5aaca617428",
+      "official-854f43e6d27e4737",
+      "official-906d5b44e150062b",
+      "official-daf6022dbcc08389"
+    ]
+  },
+  {
+    "record_id": "reservation-payment-nature",
+    "source_review_date": "2026-12-27",
+    "scope": "Law 6098, Articles 177–178",
+    "status": "provisions-checked",
+    "source_ids": [
+      "official-21163d5144383f74",
+      "official-59bfd92acda82670"
+    ]
+  },
+  {
+    "record_id": "prepaid-housing-contract-form",
+    "source_review_date": "2026-12-27",
+    "scope": "Law 6502, Articles 40–41",
+    "status": "provisions-checked",
+    "source_ids": [
+      "official-21163d5144383f74",
+      "official-6e19a258ccd1430a"
+    ]
+  },
+  {
+    "record_id": "new-build-delivery-security",
+    "source_review_date": "2026-12-27",
+    "scope": "Law 6502, Articles 42 and 44",
+    "status": "provisions-checked",
+    "source_ids": [
+      "official-21163d5144383f74"
+    ]
+  },
+  {
+    "record_id": "tenanted-property-purchase",
+    "source_review_date": "2026-12-27",
+    "scope": "Law 6098, Article 310",
+    "status": "provisions-checked",
+    "source_ids": [
+      "official-59bfd92acda82670"
+    ]
+  },
+  {
+    "record_id": "investment-citizenship-application-stages",
+    "source_review_date": "2026-12-27",
+    "scope": "NVI investor procedure, Articles 3–7, official copy retrieved 25 December 2026",
+    "status": "archived-procedure-checked",
+    "source_ids": [
+      "official-00848c50a85242f1",
+      "official-9933f465903b9bb6"
+    ]
+  },
+  {
+    "record_id": "investment-continuing-compliance",
+    "source_review_date": "2026-12-27",
+    "scope": "NVI investor procedure, Article 8, official copy retrieved 25 December 2026. Law 5901, Article 31",
+    "status": "archived-procedure-checked",
+    "source_ids": [
+      "official-00848c50a85242f1",
+      "official-9933f465903b9bb6"
+    ]
+  },
+  {
+    "record_id": "citizenship-count-2018-2024",
+    "source_review_date": "2026-12-27",
+    "scope": "Parliamentary replies 7/32663, 12 December 2025, and 7/23494, 19 June 2026",
+    "status": "official-excerpts-checked",
+    "source_ids": [
+      "official-50ae73dc698b10a2",
+      "official-81b0ffeb86b09948"
+    ]
+  }
+]

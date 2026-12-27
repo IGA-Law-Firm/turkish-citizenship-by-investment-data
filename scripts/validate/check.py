@@ -45,7 +45,7 @@ def validate(value, spec, label):
         require(len(value)>=spec.get("minLength",0),label)
         require(re.search(spec.get("pattern",""),value),label)
         if spec.get("format")=="date":
-            require(date.fromisoformat(value).isoformat()==value and value<="2026-12-22",label)
+            require(date.fromisoformat(value).isoformat()==value and value<="2026-12-27",label)
         if spec.get("format")=="uri":
             url = urlsplit(value)
             require(url.hostname and not url.username and not re.search(r"\s",value),label)
@@ -92,6 +92,29 @@ def check_data():
         require(source["related_record_ids"]==sorted(k for k,v in ids.items() if sid in v["source_ids"]),sid)
     return ids, sources
 
+def check_reviews(records, sources):
+    reviews = read("metadata/source-review/records.json")
+    access = read("metadata/source-review/access.json")
+    refs = read("metadata/source-review/supplementary-references.json")
+    require(all(row["last_source_checked"] for row in records.values()),"Missing check date")
+    require(len(reviews)==8 and len({r["record_id"] for r in reviews})==8,"Review count")
+    require({r["record_id"] for r in reviews}=={k for k,v in records.items() if v["last_source_checked"]>"2026-12-22"},"Review coverage")
+    for review in reviews:
+        record = records[review["record_id"]]
+        require(review["source_ids"]==record["source_ids"],"Review references")
+        require(record["last_source_checked"]==review["source_review_date"]=="2026-12-27","Review dates")
+        require(review["scope"] and review["status"] in {"implementation-conflict","archived-procedure-checked","provisions-checked","official-excerpts-checked"},"Review scope")
+    require(len(access)==len(sources) and {a["source_id"] for a in access}==set(sources),"Source checks")
+    for item in access:
+        require(item["checked_on"]=="2026-12-27","Access date")
+        expected = "http-retrieved" if item["http_status"]==200 else "web-reader-retrieved" if item["web_reader"] in ("text/html","application/pdf") else "recheck-required"
+        require(item["availability"]==expected,"Availability")
+    require(len(refs)==4 and len({ref["id"] for ref in refs})==4,"Supplementary references")
+    for ref in refs:
+        require(ref["url"].startswith("https://") and set(ref["related_record_ids"])<=set(records),"Reference scope")
+        require(date.fromisoformat(ref["publication_date"])<=date.fromisoformat(ref["checked_on"]),"Reference chronology")
+    return sorted(r["record_id"] for r in reviews)
+
 def check_metadata():
     package = read("datapackage.json")
     dcat = read("metadata/dcat/dataset.json")
@@ -104,10 +127,10 @@ def check_metadata():
     require(dcat["dcat:version"]==package["version"]==code["version"]==VERSION,"Version")
     require(dcat["dct:source"]["@id"]==code["isBasedOn"]==package["sources"][0]["path"]==SOURCE,"Source")
     citation = (ROOT/"CITATION.cff").read_text()
-    for field in ["cff-version: 1.2.0","type: dataset","date-released: 2026-12-22",
-                  '  - name: "IGA Law Firm"','version: "4.0.0"','url: "'+SOURCE+'"',"license: CC-BY-4.0"]:
+    for field in ["cff-version: 1.2.0","type: dataset",'title: "'+TITLE+'"',
+                  '  - name: "IGA Law Firm"','version: "'+VERSION+'"','url: "https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data"']:
         require(field in citation.splitlines(),"Citation: "+field)
-    require("doi:" not in citation.lower(),"Unexpected DOI")
+    require("doi:" not in citation.lower() and "date-released:" not in citation,"Unissued release metadata")
 
 def scan():
     deny = re.compile(r"(?i)sardag|ketenci|ralegal|gkconsultation|BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|(?:AKIA|ASIA)[A-Z0-9]{16}|\b(?:secret|password|api[_-]?key)\s*[:=]\s*\S+|\b\d{11}\b|\bTR\d{24}\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}")
@@ -125,12 +148,14 @@ def scan():
 
 def main():
     records, sources = check_data()
+    reviewed = check_reviews(records, sources)
     check_metadata()
     files = scan()
     manifest = dict(version=VERSION,source=SOURCE,source_version="4.0.0",
         source_sha256=read("scripts/export/inputs.json")["record-index.json"],
-        export_date="2026-12-26",collection_count=8,module_count=14,record_count=len(records),
-        reference_count=len(sources),changed_record_ids=sorted(records),legal_approval="pending",
+        export_date="2026-12-27",collection_count=8,module_count=14,record_count=len(records),
+        reference_count=len(sources),supplementary_reference_count=4,changed_record_ids=reviewed,
+        legal_approval="pending",release_status="private-candidate",
         validation="offline index checks passed; external and release checks pending",files=files)
     if sys.argv[1:]==["--prepare"]:
         (ROOT/"release-manifest.json").write_text(json.dumps(manifest,indent=2)+"\n")

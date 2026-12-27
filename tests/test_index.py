@@ -24,5 +24,14 @@ class IndexTests(unittest.TestCase):
     def test_source_consistency(self):
         check.check_data()
 
+    def test_review_dates_and_source_coverage(self):
+        records, sources = check.check_data()
+        reviewed = check.check_reviews(records, sources)
+        self.assertEqual(len(reviewed), 8)
+        self.assertEqual(len([r for r in records.values() if r["last_source_checked"]]), 101)
+        records[reviewed[0]]["last_source_checked"] = None
+        with self.assertRaises(ValueError):
+            check.check_reviews(records, sources)
+
     def test_metadata(self):
         check.check_metadata()

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gazette-april",
+    "publication_date": "2026-04-29",
+    "title": "Taşınmaz Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik, Articles 5–6",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260429-4.htm",
+    "related_record_ids": [
+      "secure-payment-system"
+    ],
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "gazette-october",
+    "publication_date": "2026-10-01",
+    "title": "Taşınmaz Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik, Articles 1–2",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-1-1.htm",
+    "related_record_ids": [
+      "secure-payment-system"
+    ],
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "tkgm-notice",
+    "publication_date": "2026-12-02",
+    "title": "TKGM, Güvenli Ödeme Sistemi, instruction dated 30 November 2026",
+    "url": "https://www.tkgm.gov.tr/duyurular/guvenli-odeme-sistemi-konulu-duyuru",
+    "related_record_ids": [
+      "secure-payment-system"
+    ],
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "population-regulation",
+    "publication_date": "2020-05-09",
+    "title": "Nüfus Hizmetleri Uygulama Yönetmeliği, Article 59",
+    "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=2505&MevzuatTertip=5&MevzuatTur=21",
+    "related_record_ids": [
+      "apostille-eg",
+      "apostille-jo",
+      "apostille-lb"
+    ],
+    "checked_on": "2026-12-27"
+  }
+]

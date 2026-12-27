@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 TITLE = "Turkish Citizenship by Investment and Real Estate Legal Data"
 SOURCE = "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json"
 COLLECTIONS = [
@@ -55,6 +55,8 @@ def read_source(folder):
         rows = {r["recordId"]: r for r in csv.DictReader(stream) if r["language"] == "en"}
     groups = {name: [] for name in COLLECTIONS}
     sources = {}
+    reviews = json.loads((ROOT / "metadata/source-review/records.json").read_text())
+    dates = {entry["record_id"]: entry["source_review_date"] for entry in reviews}
     for a in sorted(index["records"], key=lambda r: r["recordId"]):
         if a["language"] != "en":
             continue
@@ -76,11 +78,11 @@ def read_source(folder):
             record_id=rid, dataset_id=dataset, research_module=membership.pop(rid),
             topic=a["recordTitle"], jurisdiction="TR", language="en",
             source_dataset_id=a["sourceDatasetId"], source_ids=sorted(r["id"] for r in refs),
-            website_record_url=a["canonicalSourceUrl"], last_source_checked=a["verificationDate"] or None,
+            website_record_url=a["canonicalSourceUrl"], last_source_checked=a["verificationDate"] or dates.pop(rid),
             record_publication_date=a["recordPublicationDate"] or None, record_version=a["recordVersion"] or None,
             dataset_version=a["version"], rights_status="index-metadata-only",
             legal_review_status="unconfirmed-for-release", information_status="index-only"))
-    if rows or membership:
+    if rows or membership or dates:
         raise ValueError("Unmatched source rows or memberships")
     groups[COLLECTIONS[-1]] = [sources[k] for k in sorted(sources)]
     return groups

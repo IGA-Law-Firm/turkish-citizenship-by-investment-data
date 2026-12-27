@@ -1,10 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the original IGA record index. This projection is a local candidate."
-title: "IGA Legal Data Center record index"
+message: "Cite this index with its version and the original IGA Legal Data Center record index."
+title: "Turkish Citizenship by Investment and Real Estate Legal Data"
 type: dataset
 authors:
   - name: "IGA Law Firm"
-version: "4.0.0"
-date-released: 2026-12-22
-license: CC-BY-4.0
-url: "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json"
+version: "0.2.0"
+url: "https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data"
