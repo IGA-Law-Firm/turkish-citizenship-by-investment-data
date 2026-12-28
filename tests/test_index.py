@@ -36,6 +36,19 @@ class IndexTests(unittest.TestCase):
     def test_metadata(self):
         check.check_metadata()
 
+    def test_only_approved_public_registration_lines_are_allowed(self):
+        readme = (check.ROOT / "README.md").read_text(encoding="utf-8")
+        check.check_profile_privacy(readme, "README.md")
+        extra_number = "12345"
+        for text, name in [
+            (readme, "GOVERNANCE.md"),
+            (readme.replace("14900", "14901"), "README.md"),
+            (readme + "\nTBB registration number: " + extra_number, "README.md"),
+            (readme + "\nRegistration No.: " + extra_number, "README.md"),
+        ]:
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                check.check_profile_privacy(text, name)
+
     def test_profile_rejects_extra_registration_fields(self):
         from unittest.mock import patch
         read = check.read

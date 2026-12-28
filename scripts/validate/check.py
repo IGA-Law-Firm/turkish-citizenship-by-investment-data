@@ -196,10 +196,16 @@ def check_rights(paths, scope):
     require(paths["RIGHTS.md"] == "9025e444331df3727e9d5089f7bed8f2db3e30a95dc183e45da8b59f3d51c7be", "Rights statement")
 
 
-def check_profile_privacy(text):
+def check_profile_privacy(text, name=None):
     forbidden = ("registry_name", "registration_basis", "name_match_basis", "izmir_bar", "avukatarama")
     require(not any(key in text.casefold() for key in forbidden), "Private registration details")
-    require(not re.search(r"(?i)(?:bar number|registration number|sicil|tbb).{0,20}\d{4,}", text),
+    if name == "README.md":
+        # Only the two public credentials supplied for the founding attorney.
+        for line in ("- İzmir Bar Association Registration No.: 14900",
+                     "- Union of Turkish Bar Associations Registration No.: 154273"):
+            require(text.splitlines().count(line) == 1, "Public registration details")
+            text = text.replace(line, "", 1)
+    require(not re.search(r"(?i)(?:bar number|registration (?:number|no\.?)|sicil|tbb).{0,20}\d{4,}", text),
             "Registration number")
 
 
@@ -208,12 +214,12 @@ def scan():
     paths = {}
     for path in sorted(ROOT.rglob("*")):
         name = path.relative_to(ROOT).as_posix()
-        if name.startswith(".git/") or path.is_dir() or name in ("SHA256SUMS","release-manifest.json"):
+        if name.startswith(".git/") or path.is_dir() or name in (".git","SHA256SUMS","release-manifest.json"):
             continue
         require(not path.is_symlink() and (path.suffix in {".md",".json",".csv",".py",".cff",".yml",".yaml"} or name in ("LICENSE",".gitignore")),name)
         data = path.read_bytes()
         if name!="scripts/validate/check.py":
-            check_profile_privacy(data.decode("utf-8"))
+            check_profile_privacy(data.decode("utf-8"), name)
             require(not deny.search(data.decode("utf-8")),name)
         paths[name] = hashlib.sha256(data).hexdigest()
     return paths
