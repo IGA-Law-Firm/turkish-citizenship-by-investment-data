@@ -1,0 +1,32 @@
+{
+  "title": "Turkish Citizenship by Investment and Real Estate Legal Data",
+  "upload_type": "dataset",
+  "version": "0.3.0",
+  "creators": [
+    {
+      "name": "IGA Law Firm"
+    }
+  ],
+  "description": "English index of the IGA Legal Data Center with evidence notes, investment route comparisons and hypothetical real estate calculations, receipt checks, provision references and authentication guidance for use in T\u00fcrkiye. The legal and professional conduct review is complete. CC BY 4.0 covers original IGA research and documentation. MIT covers original scripts and tests. Professional identifiers and third-party material are excluded. See RIGHTS.md.",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Turkish citizenship by investment",
+    "Turkish citizenship by real estate investment",
+    "land registry",
+    "foreign currency documentation",
+    "legal research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data/releases/tag/v0.3.0",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}

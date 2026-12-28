@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "kind",
+      "procedure",
+      "reference",
+      "sequence",
+      "currency",
+      "submission",
+      "properties",
+      "declared",
+      "paid",
+      "expected_status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z-]+$"
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1,
+        "const": "hypothetical"
+      },
+      "procedure": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "standard",
+          "historical",
+          "exception"
+        ]
+      },
+      "reference": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "transaction",
+          "missing",
+          "property"
+        ]
+      },
+      "sequence": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "after",
+          "before",
+          "unknown"
+        ]
+      },
+      "currency": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "TRY",
+          "foreign"
+        ]
+      },
+      "submission": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "before",
+          "after"
+        ]
+      },
+      "properties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ttb",
+            "dab"
+          ],
+          "properties": {
+            "ttb": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[1-9][0-9]*$"
+            },
+            "dab": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[1-9][0-9]*$"
+            }
+          }
+        }
+      },
+      "declared": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "paid": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "expected_status": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "checks-met",
+          "issue",
+          "manual-review"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 2,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "historical_reference",
+      "authority",
+      "title",
+      "url",
+      "locator",
+      "sha256",
+      "related_record_ids",
+      "scope",
+      "exclusions",
+      "checked_on",
+      "legal_review_status",
+      "rights_status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "historical_reference": {
+        "type": "string",
+        "minLength": 1
+      },
+      "authority": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "minLength": 1,
+        "format": "uri"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "sha256": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "related_record_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "scope": {
+        "type": "string",
+        "minLength": 1
+      },
+      "exclusions": {
+        "type": "string",
+        "minLength": 1
+      },
+      "checked_on": {
+        "type": "string",
+        "minLength": 1,
+        "format": "date"
+      },
+      "legal_review_status": {
+        "type": "string",
+        "minLength": 1,
+        "const": "review-completed"
+      },
+      "rights_status": {
+        "type": "string",
+        "minLength": 1,
+        "const": "CC-BY-4.0-IGA-original-only"
+      }
+    }
+  }
+}

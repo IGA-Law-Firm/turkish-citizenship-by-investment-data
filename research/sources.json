@@ -1,0 +1,47 @@
+[
+  {
+    "id": "reg-current",
+    "title": "Turkish Citizenship Law Implementing Regulation",
+    "type": "regulation",
+    "document_date": "2010-04-06",
+    "checked_on": "2026-12-27",
+    "url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
+    "sha256": "f7096a1118ba768c08c5b3b2ea7bd325460daf5286c4608adcc6b2e592dc35c4"
+  },
+  {
+    "id": "tkgm-guide",
+    "title": "TKGM implementation guide for citizenship by real estate acquisition",
+    "type": "administrative-guide",
+    "document_date": "2024-12-09",
+    "checked_on": "2026-12-27",
+    "url": "https://www.tkgm.gov.tr/media-library/b9463be4696e4f83828ea22e321a85ff.pdf",
+    "sha256": "ca40bf3d5429741a0cbfd33bdca4bd5ac8cbf1227da2711734c7ad3aedd484b8"
+  },
+  {
+    "id": "tkgm-circular",
+    "title": "TKGM Circular 2024/4, amended text referring to approval 21914825 of 28 September 2026",
+    "type": "circular",
+    "document_date": "2024-06-13",
+    "checked_on": "2026-12-27",
+    "url": "https://www.tkgm.gov.tr/media-library/f25110991d7a48f6b1b972d593dd78ee.pdf",
+    "sha256": "88fdb86ebbd55e4a3bc3d2c61752ff048ad4860b8d6bde8ce224145a2f88afcf"
+  },
+  {
+    "id": "official-00848c50a85242f1",
+    "title": "NVI procedures and principles for exceptional acquisition of Turkish citizenship by foreign investors",
+    "type": "administrative-instruction",
+    "document_date": null,
+    "checked_on": "2026-12-27",
+    "url": "https://nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/yabanci-yatirimcilarin-istisnai-olarak-turk-vatandasligini-kazanmalarina-iliskin-usul-ve-esaslar.pdf",
+    "sha256": "222610c3ea1f8686122a2b60717e5b34c8775b2052ed08700623272ebfb7f297"
+  },
+  {
+    "id": "official-9933f465903b9bb6",
+    "title": "Turkish Citizenship Law No. 5901",
+    "type": "law",
+    "document_date": "2009-06-12",
+    "checked_on": "2026-12-27",
+    "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5901.pdf",
+    "sha256": "33f28e18ff21890c08986013a4e984cd0b7f57f58641bf69a350a9d2a1f8bba1"
+  }
+]

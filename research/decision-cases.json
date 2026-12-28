@@ -1,0 +1,178 @@
+[
+  {
+    "id": "linked",
+    "kind": "hypothetical",
+    "procedure": "standard",
+    "reference": "transaction",
+    "sequence": "after",
+    "currency": "TRY",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "checks-met"
+  },
+  {
+    "id": "reference-absent",
+    "kind": "hypothetical",
+    "procedure": "standard",
+    "reference": "missing",
+    "sequence": "after",
+    "currency": "TRY",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "issue"
+  },
+  {
+    "id": "wrong-currency",
+    "kind": "hypothetical",
+    "procedure": "standard",
+    "reference": "property",
+    "sequence": "before",
+    "currency": "TRY",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "issue"
+  },
+  {
+    "id": "late-receipt",
+    "kind": "hypothetical",
+    "procedure": "standard",
+    "reference": "property",
+    "sequence": "after",
+    "currency": "TRY",
+    "submission": "after",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "issue"
+  },
+  {
+    "id": "unknown-sequence",
+    "kind": "hypothetical",
+    "procedure": "standard",
+    "reference": "property",
+    "sequence": "unknown",
+    "currency": "TRY",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "manual-review"
+  },
+  {
+    "id": "historical",
+    "kind": "hypothetical",
+    "procedure": "historical",
+    "reference": "property",
+    "sequence": "before",
+    "currency": "foreign",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "manual-review"
+  },
+  {
+    "id": "special-procedure",
+    "kind": "hypothetical",
+    "procedure": "exception",
+    "reference": "property",
+    "sequence": "after",
+    "currency": "TRY",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "expected_status": "manual-review"
+  },
+  {
+    "id": "payment-gap",
+    "kind": "hypothetical",
+    "procedure": "standard",
+    "reference": "property",
+    "sequence": "before",
+    "currency": "foreign",
+    "submission": "before",
+    "properties": [
+      {
+        "ttb": "235000",
+        "dab": "215000"
+      },
+      {
+        "ttb": "195000",
+        "dab": "205000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "399999",
+    "expected_status": "issue"
+  }
+]

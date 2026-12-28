@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "kind",
+      "currency",
+      "research_id",
+      "properties",
+      "declared",
+      "paid",
+      "confirmed",
+      "amount_test"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1,
+        "const": "hypothetical"
+      },
+      "currency": {
+        "type": "string",
+        "minLength": 1,
+        "const": "USD"
+      },
+      "research_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "properties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ttb",
+            "dab"
+          ],
+          "properties": {
+            "ttb": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[1-9][0-9]*$"
+            },
+            "dab": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[1-9][0-9]*$"
+            }
+          }
+        }
+      },
+      "declared": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "paid": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "confirmed": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "amount_test": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

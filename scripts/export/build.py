@@ -7,9 +7,11 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-VERSION = "0.2.0"
+RIGHTS = "metadata/rights-scope.json"
+VERSION = "0.3.0"
 TITLE = "Turkish Citizenship by Investment and Real Estate Legal Data"
 SOURCE = "https://igalawfirm.com/datasets/ldc-3/4.0.0/record-index.json"
+RESEARCH = ("findings", "sources", "routes", "examples", "provenance", "decision-cases", "authentication")
 COLLECTIONS = [
     "citizenship-investment-routes", "real-estate-citizenship-eligibility",
     "property-payment-transaction-rules", "investment-costs-taxes",
@@ -114,13 +116,24 @@ def export(groups):
             columns = [dict(name=k,datatype="date" if k in ("last_source_checked","record_publication_date") else "string")
                        for k in rows[0]]
             tables.append(dict(url="../../"+path,tableSchema=dict(columns=columns,primaryKey=columns[0]["name"])))
+    for name in RESEARCH:
+        path = f"research/{name}.json"
+        resources.append(dict(name=f"research-{name}", path=path, format="json", mediatype="application/json",
+                              schema=f"schemas/research-{name}.json"))
+        distributions.append({"@type":"dcat:Distribution","dcat:downloadURL":{"@id":path},"dcat:mediaType":"application/json"})
+    for resource in resources:
+        resource["rights"] = RIGHTS
+    for distribution in distributions:
+        distribution["dct:rights"] = {"@id": RIGHTS}
+    identity = json.loads((ROOT/"metadata/identity.json").read_text())
     write_json("metadata/csvw/tables.json",{"@context":"http://www.w3.org/ns/csvw","tables":tables})
     write_json("metadata/dcat/dataset.json",{"@context":{"dcat":"http://www.w3.org/ns/dcat#","dct":"http://purl.org/dc/terms/"},
-        "@type":"dcat:Dataset","dct:title":TITLE,"dct:source":{"@id":SOURCE},"dcat:version":VERSION,"dcat:distribution":distributions})
-    write_json("datapackage.json",dict(name="turkish-citizenship-investment-data",title=TITLE,version=VERSION,
+        "@type":"dcat:Dataset","dct:rights":{"@id":RIGHTS},"dct:title":TITLE,"dct:source":{"@id":SOURCE},"dcat:version":VERSION,"dct:creator":{"@id":identity["institution_url"]},"dcat:distribution":distributions})
+    write_json("datapackage.json",dict(name="turkish-citizenship-investment-data",title=TITLE,version=VERSION, rights=RIGHTS,
+        contributors=[dict(title=identity["institution"],role="author",path=identity["institution_url"])],
         resources=resources,sources=[dict(title="IGA Legal Data Center record index",path=SOURCE)]))
     write_json("codemeta.json",{"@context":"https://schema.org","@type":"Dataset","name":TITLE,"version":VERSION,
-        "isBasedOn":SOURCE,"inLanguage":"en","description":"An English index of legal research and linked sources."})
+        "usageInfo":"RIGHTS.md","isBasedOn":SOURCE,"inLanguage":"en","creator":{"@type":"Organization","name":"IGA Law Firm","url":identity["institution_url"]},"description":"An English legal research index and evidence notes on Turkish citizenship by investment."})
     write_json("documentation/research-modules/membership.json",{k:sorted(v) for k,v in sorted(modules.items())})
     (ROOT/"documentation/data-coverage").mkdir(parents=True,exist_ok=True)
     (ROOT/"documentation/data-coverage/collections.md").write_text("\n".join(coverage)+"\n")

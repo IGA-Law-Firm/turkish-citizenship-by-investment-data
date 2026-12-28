@@ -1,0 +1,21 @@
+{
+  "institution": "IGA Law Firm",
+  "institution_url": "https://igalawfirm.com/en/",
+  "profile": {
+    "name": "Irmak Gürer Aksöz",
+    "role": "Founding Attorney",
+    "profile_url": "https://igalawfirm.com/en/team/irmak-gurer-aksoz/",
+    "published_guide": "https://igalawfirm.com/en/blog/turkish-citizenship-by-real-estate-investment-2025-complete-guide/"
+  },
+  "dataset_creator": "IGA Law Firm",
+  "dataset_reviewer": "Irmak Gürer Aksöz",
+  "resources": {
+    "legal_index": "https://igalawfirm.com/en/legal-data-center/#ldc-open-data",
+    "programme": "https://igalawfirm.com/en/turkish-citizenship-by-investment/",
+    "representation": "https://igalawfirm.com/en/turkish-citizenship-by-investment-lawyer/",
+    "property_guide": "https://igalawfirm.com/en/blog/turkish-citizenship-by-real-estate-investment-2025-complete-guide/",
+    "purchase_reconciliation": "https://igalawfirm.com/en/legal-practice-insights/#pi-019",
+    "payment_evidence": "https://igalawfirm.com/en/legal-practice-insights/#pi-026",
+    "purchase_sequence": "https://igalawfirm.com/en/blog/buy-property-turkey-citizenship-decision-sequence/"
+  }
+}
