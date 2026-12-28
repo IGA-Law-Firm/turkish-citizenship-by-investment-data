@@ -1,103 +1,183 @@
 {
   "name": "turkish-citizenship-investment-data",
   "title": "Turkish Citizenship by Investment and Real Estate Legal Data",
-  "version": "0.2.0",
+  "version": "0.3.0",
+  "rights": "metadata/rights-scope.json",
+  "contributors": [
+    {
+      "title": "IGA Law Firm",
+      "role": "author",
+      "path": "https://igalawfirm.com/en/"
+    }
+  ],
   "resources": [
     {
       "name": "citizenship-investment-routes-json",
       "path": "data/citizenship-investment-routes.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "citizenship-investment-routes-csv",
       "path": "data/citizenship-investment-routes.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "real-estate-citizenship-eligibility-json",
       "path": "data/real-estate-citizenship-eligibility.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "real-estate-citizenship-eligibility-csv",
       "path": "data/real-estate-citizenship-eligibility.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "property-payment-transaction-rules-json",
       "path": "data/property-payment-transaction-rules.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "property-payment-transaction-rules-csv",
       "path": "data/property-payment-transaction-rules.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "investment-costs-taxes-json",
       "path": "data/investment-costs-taxes.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "investment-costs-taxes-csv",
       "path": "data/investment-costs-taxes.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "citizenship-documentation-json",
       "path": "data/citizenship-documentation.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "citizenship-documentation-csv",
       "path": "data/citizenship-documentation.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "legal-change-tracker-json",
       "path": "data/legal-change-tracker.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "legal-change-tracker-csv",
       "path": "data/legal-change-tracker.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "citizenship-real-estate-statistics-json",
       "path": "data/citizenship-real-estate-statistics.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "citizenship-real-estate-statistics-csv",
       "path": "data/citizenship-real-estate-statistics.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "legal-sources-authorities-json",
       "path": "data/legal-sources-authorities.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "rights": "metadata/rights-scope.json"
     },
     {
       "name": "legal-sources-authorities-csv",
       "path": "data/legal-sources-authorities.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-findings",
+      "path": "research/findings.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-findings.json",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-sources",
+      "path": "research/sources.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-sources.json",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-routes",
+      "path": "research/routes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-routes.json",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-examples",
+      "path": "research/examples.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-examples.json",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-provenance",
+      "path": "research/provenance.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-provenance.json",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-decision-cases",
+      "path": "research/decision-cases.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-decision-cases.json",
+      "rights": "metadata/rights-scope.json"
+    },
+    {
+      "name": "research-authentication",
+      "path": "research/authentication.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/research-authentication.json",
+      "rights": "metadata/rights-scope.json"
     }
   ],
   "sources": [

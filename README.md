@@ -2,7 +2,25 @@
 
 Open legal research and structured data on Turkish citizenship by investment and real estate transactions. Maintained by IGA Law Firm.
 
-This English research index draws on the [IGA Legal Data Center](https://igalawfirm.com/en/legal-data-center/#ldc-open-data). Version 0.2.0 covers 101 records in 14 research modules and 47 original source links. Follow the record links for context and check applicable law before acting.
+This English research index draws on the [IGA Legal Data Center](https://igalawfirm.com/en/legal-data-center/#ldc-open-data). Version 0.3.0 builds on the 0.2.0 index with 101 records in 14 research modules and 47 original source links. Follow the record links for context and check applicable law before acting.
+
+## Turkish citizenship by investment
+
+The [route comparison](research/routes.json) distinguishes seven investment and employment conditions under Article 20. The [evidence notes](research/findings.json) address Turkish citizenship by real estate investment, including ownership, purchase versus promise, registration, valuation and foreign currency documentation. The [primary documents](research/sources.json) identify the exact versions checked. The [worked examples](research/examples.json) use hypothetical amounts. The notes distinguish confirmed provisions from questions requiring individual assessment.
+
+## What can change when the amount stays the same?
+
+For an ordinary purchase, the two property amounts can clear the threshold while a receipt still needs attention. In the [hypothetical exercises](research/decision-cases.json), four files have the same USD 410,000 confirmation total. Only one meets all the modelled checks. The other three isolate a missing reference, the wrong receipt currency and late submission. Run `python3 -B scripts/validate/decision.py` to reproduce the results and see the supporting evidence IDs. The script accepts no transaction inputs.
+
+Use the [provision map](research/provenance.json) to find each source, locator, document fingerprint and corresponding LDC record. The [institutional record](metadata/identity.json) links to the programme guide, property guide and practice notes. The published property guide credits [Irmak Gürer Aksöz](https://igalawfirm.com/en/team/irmak-gurer-aksoz/), founding attorney. IGA Law Firm is the dataset creator. Irmak Gürer Aksöz completed the legal and professional conduct review of this release.
+
+The [payment workflow](documentation/source-review.md#when-the-payment-system-is-used) identifies the checks for a sale using the secure payment system. The [property compliance note](documentation/source-review.md#property-certificate-and-citizenship-decisions) distinguishes the land registry certificate from the citizenship decision.
+
+The [authentication supplement](research/authentication.json) links the Turkish civil registration rule and the foreign ministry guidance for use in Türkiye to the original index. Domestic pre-certification steps in Lebanon are outside the review scope.
+
+## Cite and download
+
+[GitHub release v0.3.0](https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data/releases/tag/v0.3.0) · [Zenodo archive and version DOI](https://doi.org/10.5281/zenodo.25723948) · [Citation instructions](documentation/citation.md)
 
 ## Browse the data
 
@@ -21,8 +39,10 @@ For example, find `dab-payment` in payments and transactions. Follow its `websit
 
 ## Using the index
 
+Original IGA data, research, examples, schemas and documentation use [CC BY 4.0](LICENSE). Original scripts and tests use [MIT](LICENSE-MIT.md). The [rights map](metadata/rights-scope.json) identifies the scope by file.
+
 Read [the dictionary](DATA_DICTIONARY.md) and [rights statement](RIGHTS.md). Each JSON array in `data/` has a CSV counterpart. Join on `record_id` and use the reference table to locate source links. The [coverage map](documentation/data-coverage/collections.md) distinguishes records from reference pointers. The [methodology](METHODOLOGY.md) describes selection and reproducibility.
 
-Run `python3 scripts/validate/check.py` and `python3 -m unittest discover tests`. Run `python3 scripts/export/build.py PATH_TO_LDC_DISTRIBUTION` on a clean working copy to reproduce the export from the pinned original files. Use [the repository citation](CITATION.cff) and [source citation instructions](documentation/citation.md). See [limitations](LIMITATIONS.md) before reuse.
+Run `python3 -B scripts/validate/check.py` and `python3 -B -m unittest discover tests`. Use `python3 -B scripts/validate/monitor.py` for a separate read-only fingerprint check against the seven official documents. Run `python3 scripts/export/build.py PATH_TO_LDC_DISTRIBUTION` on a clean working copy to reproduce the export from the pinned original files. Use [the repository citation](CITATION.cff) and [source citation instructions](documentation/citation.md). See [limitations](LIMITATIONS.md) before reuse.
 
-The [source review](documentation/source-review.md) documents eight new evidence checks, five links requiring a fresh access check and the secure payment discrepancy. Repository version 0.2.0 uses LDC version 4.0.0. See the [manifest](release-manifest.json) and [checksums](SHA256SUMS).
+The [source review](documentation/source-review.md) documents eight new evidence checks, a follow-up on five links and the secure payment discrepancy. Repository version 0.3.0 uses LDC version 4.0.0. See the [manifest](release-manifest.json) and [checksums](SHA256SUMS).

@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "Cite this index with its version and the original IGA Legal Data Center record index."
+message: "Cite this dataset with its version and the original IGA Legal Data Center record index."
 title: "Turkish Citizenship by Investment and Real Estate Legal Data"
 type: dataset
 authors:
   - name: "IGA Law Firm"
-version: "0.2.0"
-date-released: 2026-12-27
+version: "0.3.0"
+date-released: 2026-12-28
+doi: "10.5281/zenodo.25723948"
 url: "https://github.com/IGA-Law-Firm/turkish-citizenship-by-investment-data"

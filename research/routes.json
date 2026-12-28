@@ -1,0 +1,65 @@
+[
+  {
+    "record_id": "route-fixed-capital",
+    "article": "20(2)(a)",
+    "route": "Fixed capital",
+    "minimum": "500000",
+    "unit": "USD or equivalent foreign currency",
+    "authority": "Ministry of Industry and Technology",
+    "condition": "Capital investment"
+  },
+  {
+    "record_id": "route-real-estate",
+    "article": "20(2)(b)",
+    "route": "Real estate",
+    "minimum": "400000",
+    "unit": "USD or equivalent foreign currency",
+    "authority": "Ministry of Environment, Urbanisation and Climate Change",
+    "condition": "Three-year registered restriction"
+  },
+  {
+    "record_id": "route-employment",
+    "article": "20(2)(c)",
+    "route": "Employment",
+    "minimum": "50",
+    "unit": "jobs",
+    "authority": "Ministry of Labour and Social Security",
+    "condition": "Jobs created"
+  },
+  {
+    "record_id": "route-bank-deposit",
+    "article": "20(2)(ç)",
+    "route": "Bank deposit",
+    "minimum": "500000",
+    "unit": "USD or equivalent foreign currency",
+    "authority": "Banking Regulation and Supervision Agency",
+    "condition": "Three-year deposit in a bank operating in Türkiye"
+  },
+  {
+    "record_id": "route-government-bonds",
+    "article": "20(2)(d)",
+    "route": "Government debt instruments",
+    "minimum": "500000",
+    "unit": "USD or equivalent foreign currency",
+    "authority": "Ministry of Treasury and Finance",
+    "condition": "Three-year holding"
+  },
+  {
+    "record_id": "route-investment-funds",
+    "article": "20(2)(e)",
+    "route": "Real estate or venture capital investment fund units",
+    "minimum": "500000",
+    "unit": "USD or equivalent foreign currency",
+    "authority": "Capital Markets Board",
+    "condition": "At least three years of holding"
+  },
+  {
+    "record_id": "route-private-pension",
+    "article": "20(2)(f)",
+    "route": "Private pension",
+    "minimum": "500000",
+    "unit": "USD or equivalent foreign currency",
+    "authority": "Insurance and Private Pension Regulation and Supervision Agency",
+    "condition": "Specified funds and three years in the system"
+  }
+]

@@ -35,3 +35,12 @@ class IndexTests(unittest.TestCase):
 
     def test_metadata(self):
         check.check_metadata()
+
+    def test_profile_rejects_extra_registration_fields(self):
+        from unittest.mock import patch
+        read = check.read
+        identity = read("metadata/identity.json")
+        identity["profile"]["registration_number"] = "example"
+        with patch.object(check, "read", side_effect=lambda path: identity if path == "metadata/identity.json" else read(path)):
+            with self.assertRaisesRegex(ValueError, "Public profile fields"):
+                check.check_metadata()

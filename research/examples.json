@@ -1,0 +1,82 @@
+[
+  {
+    "id": "offset",
+    "kind": "hypothetical",
+    "currency": "USD",
+    "research_id": "evidence-cap",
+    "properties": [
+      {
+        "ttb": "250000",
+        "dab": "210000"
+      },
+      {
+        "ttb": "170000",
+        "dab": "210000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "confirmed": "380000",
+    "amount_test": "shortfall"
+  },
+  {
+    "id": "boundary",
+    "kind": "hypothetical",
+    "currency": "USD",
+    "research_id": "evidence-cap",
+    "properties": [
+      {
+        "ttb": "230000",
+        "dab": "220000"
+      },
+      {
+        "ttb": "180000",
+        "dab": "190000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "confirmed": "400000",
+    "amount_test": "met"
+  },
+  {
+    "id": "excess",
+    "kind": "hypothetical",
+    "currency": "USD",
+    "research_id": "evidence-cap",
+    "properties": [
+      {
+        "ttb": "265000",
+        "dab": "265000"
+      },
+      {
+        "ttb": "155000",
+        "dab": "150000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "420000",
+    "confirmed": "415000",
+    "amount_test": "met"
+  },
+  {
+    "id": "payment-shortfall",
+    "kind": "hypothetical",
+    "currency": "USD",
+    "research_id": "evidence-cap",
+    "properties": [
+      {
+        "ttb": "210000",
+        "dab": "210000"
+      },
+      {
+        "ttb": "190000",
+        "dab": "190000"
+      }
+    ],
+    "declared": "420000",
+    "paid": "399999",
+    "confirmed": "400000",
+    "amount_test": "shortfall"
+  }
+]

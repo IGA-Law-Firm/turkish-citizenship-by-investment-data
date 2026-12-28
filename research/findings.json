@@ -1,0 +1,688 @@
+[
+  {
+    "record_id": "evidence-decision",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "real-estate",
+    "topic": "Real estate",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Does the property threshold confer citizenship?",
+    "factual_summary": "Article 20 provides a route to a discretionary presidential decision. The responsible ministry determines whether the real estate condition is met.",
+    "conditions": "Identify the applicable route and obtain the competent authority’s determination.",
+    "exceptions": "The threshold is only one condition.",
+    "competent_authority": "Ministry of Environment, Urbanisation and Climate Change",
+    "required_documentation": "Competent authority determination",
+    "legal_basis": [
+      {
+        "source_id": "reg-current",
+        "locator": "Art. 20(1)–(2), introductory text and (b)"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "The determination does not predict the decision on citizenship.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "route-real-estate"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-investment-requirements--route-real-estate",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-threshold",
+    "dataset_id": "legal-change-tracker",
+    "research_module": "route-comparison",
+    "topic": "2022 threshold and pension amendment",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Which amount applies to a new purchase?",
+    "factual_summary": "For a purchase under the current rule, the minimum is USD 400,000 or its equivalent in foreign currency. Decision 5554 replaced the earlier USD 250,000 figure.",
+    "conditions": "Check the acquisition date against the applicable version.",
+    "exceptions": "Older purchases need a separate historical assessment.",
+    "competent_authority": "Ministry of Environment, Urbanisation and Climate Change",
+    "required_documentation": "Acquisition date and consideration",
+    "legal_basis": [
+      {
+        "source_id": "reg-current",
+        "locator": "Art. 20(2)(b), note 3"
+      },
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 2, amendment chronology and p. 3, investment amount"
+      }
+    ],
+    "effective_from": "2022-06-13",
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "The date of the Gazette announcement and the effective date differ.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "change-threshold-pending"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-legal-changes--change-threshold-pending",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-title",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Property type",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Which title categories qualify for the purchase route?",
+    "factual_summary": "The rule covers condominium ownership, construction servitude and land bearing a building. For the land category the guide calls for a lawful permanent structure with an occupancy permit.",
+    "conditions": "Check the registered category and, for land with a building, the occupancy permit.",
+    "exceptions": "The guide excludes agricultural land, specified undeveloped project land and timeshare rights.",
+    "competent_authority": "Ministry of Environment, Urbanisation and Climate Change",
+    "required_documentation": "Registry extract and occupancy evidence where relevant",
+    "legal_basis": [
+      {
+        "source_id": "reg-current",
+        "locator": "Art. 20(2)(b), note 4"
+      },
+      {
+        "source_id": "tkgm-guide",
+        "locator": "pp. 2–3, property classification"
+      }
+    ],
+    "effective_from": "2023-12-12",
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "A listing description cannot establish the registry classification.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "property-types"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--property-types",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-ownership",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Personal ownership",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Whose acquisitions count toward the amount?",
+    "factual_summary": "The guide uses the individual investor’s acquisitions. Purchases in the name of a spouse, child or company do not count toward that investor’s total.",
+    "conditions": "Compare the acquiring party with the applicant.",
+    "exceptions": "A company remains a separate acquirer even where the investor manages it or holds shares.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Acquisition record",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 2, personal acquisition"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "This finding concerns the investment calculation only.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "ownership-individual"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--ownership-individual",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-shares",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Multiple completed purchases",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Does a former co-ownership prevent a purchase?",
+    "factual_summary": "The guide distinguishes buying a fractional interest from one foreign buyer acquiring the entire property from several owners. Only the latter can enter this route under the stated example.",
+    "conditions": "Compare the ownership structure before and after the transfer.",
+    "exceptions": "The number of sellers alone does not rule out the purchase.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Title before and after transfer",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 3, shared ownership example"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "Check other eligibility conditions independently.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "combine-title"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--combine-title",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-aggregation",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Combined value",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Can several purchases be counted together?",
+    "factual_summary": "There is no numerical limit on properties acquired by purchase. The declared consideration and documented payments must each meet the applicable threshold.",
+    "conditions": "Reconcile the deeds, payments and investment confirmations.",
+    "exceptions": "A promise of sale cannot cover a shortfall in completed purchases.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Deeds, payment records and confirmations",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 3, number of properties and investment amount"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "Each included property needs a separate eligibility check.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "combined-value"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--combined-value",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-promise",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Promise-of-sale limits",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Can several properties be covered by a sale promise?",
+    "factual_summary": "One notarised agreement can identify multiple properties. The required amount must be met within that agreement and paid by its date.",
+    "conditions": "Verify the agreement, advance payment and registry annotation.",
+    "exceptions": "Separate promise agreements cannot be pooled.",
+    "competent_authority": "Ministry of Environment, Urbanisation and Climate Change",
+    "required_documentation": "Notarised agreement, payment evidence and annotation",
+    "legal_basis": [
+      {
+        "source_id": "reg-current",
+        "locator": "Art. 20(2)(b)"
+      },
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 3, sale promises and payment timing"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "This route requires condominium ownership or construction servitude.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "promise-combination"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--promise-combination",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-annotation",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "property-eligibility",
+    "topic": "Restriction and resale",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "What restriction must be recorded?",
+    "factual_summary": "The purchase requires a three-year restriction on sale. A sale promise requires an annotated three-year undertaking against transfer and cancellation.",
+    "conditions": "Inspect the land register for the undertaking applicable to the route.",
+    "exceptions": "The form of the annotation depends on the transaction.",
+    "competent_authority": "Ministry of Environment, Urbanisation and Climate Change",
+    "required_documentation": "Registry annotation",
+    "legal_basis": [
+      {
+        "source_id": "reg-current",
+        "locator": "Art. 20(2)(b)"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "The provision alone does not determine the outcome of an early disposal.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "annotation-resale"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--annotation-resale",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-cap",
+    "dataset_id": "real-estate-citizenship-eligibility",
+    "research_module": "multiple-property",
+    "topic": "Hypothetical: price is not qualifying value",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "How is a lower DAB amount reflected across several purchases?",
+    "factual_summary": "For each property, use the lower of the USD investment amount in its TTB and the corresponding DAB amount. Add the resulting property amounts.",
+    "conditions": "Match each investment confirmation (TTB) to its foreign currency purchase certificate (DAB).",
+    "exceptions": "A surplus on a different certificate cannot raise a property above its own TTB amount.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Property-specific TTB and DAB",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 4, multiple-property investment confirmation"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "This calculation tests the confirmation total only.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "hypothetical-amount-cap"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#multiple-property-citizenship--hypothetical-amount-cap",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-dab",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "foreign-exchange",
+    "topic": "DAB and payment evidence",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Which evidence connects the currency conversion to the property?",
+    "factual_summary": "The bank sends the DAB to the land registry by registered electronic mail. The certificate identifies the property and reports the USD equivalent. The deed uses the lira figure on the certificate.",
+    "conditions": "Check the bank-issued certificate and the property reference.",
+    "exceptions": "The guide permits alternative parcel and unit identifiers where the property number is unavailable.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Bank-issued DAB",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "pp. 3–4, investment amount and currency purchase certificate"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "The DAB does not establish the separate total of payments.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "dab-payment"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--dab-payment",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-freshness",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "valuation",
+    "topic": "How is TTB delivered?",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "When does an investment confirmation need renewal?",
+    "factual_summary": "The amended circular limits the interval between the TTB and the transaction application to twelve months. Beyond that interval the underlying valuation must be renewed.",
+    "conditions": "Compare the TTB date and application date. Use the designated electronic channel.",
+    "exceptions": "A paper TTB is not accepted for processing.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Electronic TTB and application date",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-circular",
+        "locator": "p. 1, electronic transmission and twelve-month rule"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "This is the amended wording. Confirm transitional treatment for older files.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "ttb-electronic-delivery"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--ttb-electronic-delivery",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-exceptions",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "valuation",
+    "topic": "Public bodies and GYO",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "When does the ordinary TTB process need a separate check?",
+    "factual_summary": "The circular exempts specified public-sector transactions and real estate investment trusts from ordinary TTB confirmation. For a trust, check the relevant published valuation or request a new valuation through the designated system.",
+    "conditions": "Verify the party’s status and the report for the specific unit.",
+    "exceptions": "The published report must predate the land registry transaction and be disclosed through KAP.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Party status and applicable valuation",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-circular",
+        "locator": "p. 2, public bodies and real estate investment trusts"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "The circular provides for referral to the directorate when that report is used.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "valuation-exceptions"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--valuation-exceptions",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-fees",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "valuation",
+    "topic": "Investment confirmation",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Does the TTB determine the title fee base?",
+    "factual_summary": "The circular states that the amount in a TTB has no binding effect for title fees.",
+    "conditions": "Identify the applicable fee rules independently.",
+    "exceptions": "The investment confirmation serves the citizenship procedure.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Applicable fee rules",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-circular",
+        "locator": "p. 2, final paragraph on title fees"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "No fee rate or taxable base is inferred here.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "valuation-confirmation"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--valuation-confirmation",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-application",
+    "dataset_id": "citizenship-documentation",
+    "research_module": "route-comparison",
+    "topic": "Conformity, residence and citizenship application stages",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "all-investment-routes",
+    "legal_question": "How does the conformity certificate enter the application process?",
+    "factual_summary": "The investor instruction describes intake of residence and citizenship applications with common documents after certification. The migration authority evaluates the residence application. The citizenship authority processes the citizenship file and communicates the result through the provincial office or foreign mission.",
+    "conditions": "Identify the certifying institution for the route.",
+    "exceptions": "Applicants without a conformity certificate are directed to the relevant certifying institution.",
+    "competent_authority": "Migration and population and citizenship authorities",
+    "required_documentation": "Conformity certificate and common application documents",
+    "legal_basis": [
+      {
+        "source_id": "official-00848c50a85242f1",
+        "locator": "Art. 5–7"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-27",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "Confirm current intake channels and document requirements before relying on this procedure.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "investment-citizenship-application-stages"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#investment-citizenship-application-stages",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-compliance",
+    "dataset_id": "citizenship-investment-routes",
+    "research_module": "route-comparison",
+    "topic": "Continued compliance with investment conditions",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "all-investment-routes",
+    "legal_question": "How does the instruction address loss of an investment condition?",
+    "factual_summary": "The investor instruction requires continued compliance for the prescribed period. It directs the certifying institution to detect and notify loss of a condition and refers to cancellation under Article 31. The implementing regulation requires a Ministry inquiry when possible misrepresentation or concealment comes to light. If the inquiry establishes that the grant resulted from a false statement or concealment of a material fact, the authority that granted citizenship cancels its decision.",
+    "conditions": "Check the holding period, the event date, the evidence at acquisition and any subsequent investigation or decision.",
+    "exceptions": "The statutory cancellation grounds concern the basis for the original grant. The effect of a later breach alone requires separate assessment.",
+    "competent_authority": "Certifying institution for detection and notification, Ministry for inquiry, original decision-making authority for cancellation",
+    "required_documentation": "Original determination, evidence of continued compliance, notification, inquiry findings and any cancellation decision",
+    "legal_basis": [
+      {
+        "source_id": "official-00848c50a85242f1",
+        "locator": "Art. 8(1)–(2)"
+      },
+      {
+        "source_id": "official-9933f465903b9bb6",
+        "locator": "Art. 31(1) and Art. 32(1)"
+      },
+      {
+        "source_id": "reg-current",
+        "locator": "Art. 57(1)–(2) and Art. 58(1)–(2)"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-28",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "A notification or cancellation of an investment certificate alone does not establish a citizenship cancellation decision. How Article 8 applies to a subsequent breach without proven misrepresentation or concealment remains open for legal review.",
+    "information_status": "unresolved",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "investment-continuing-compliance"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#investment-continuing-compliance",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-receipt-link",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "foreign-exchange",
+    "topic": "DAB and payment evidence",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Can a bank receipt be matched to the conversion certificate?",
+    "factual_summary": "The receipt must show the property details from the DAB or refer to the transaction recorded there. The land office assesses whether the payer and recipient have a reasonable connection to the transaction.",
+    "conditions": "Compare the property reference or the transaction reference, then check the parties and the certified receipt.",
+    "exceptions": "A mismatch between the receipt and DAB amounts requires a separate check using the rate on the DAB.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Certified bank receipt and the corresponding DAB or historical rate evidence",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 5, section 3, receipt references and amount differences"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-28",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "A matching reference is evidence of linkage only. It cannot establish the parties’ relationship or the exchange calculation.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "dab-payment"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--dab-payment",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-receipt-sequence",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "foreign-exchange",
+    "topic": "DAB and payment evidence",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "Which currency should the receipt show?",
+    "factual_summary": "For payments under the DAB procedure, the guide distinguishes transfers before certificate issuance from those after it. Earlier transfers require foreign-currency receipts and later transfers require lira receipts.",
+    "conditions": "Establish the sequence of events and present the receipt before the undertaking is recorded.",
+    "exceptions": "Transfers predating the introduction of the DAB procedure require separate historical analysis.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Certified bank receipt and the corresponding DAB or historical rate evidence",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 5, section 3, receipt timing and currency"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-28",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "A date without a reliable sequence cannot resolve the treatment of same-day events. This check does not determine whether a secure payment system must be used.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "dab-payment"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--dab-payment",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  },
+  {
+    "record_id": "evidence-installments",
+    "dataset_id": "property-payment-transaction-rules",
+    "research_module": "foreign-exchange",
+    "topic": "DAB and payment evidence",
+    "jurisdiction": "TR",
+    "language": "en",
+    "investment_route": "real-estate",
+    "legal_question": "How should an instalment paid before the DAB procedure be reviewed?",
+    "factual_summary": "For the transitional instalment case, the guide accepts receipts for payments made before 24 January 2022. It uses the preceding business day’s central bank effective selling rate or cross rates to calculate the USD equivalent.",
+    "conditions": "Check the payment date, the applicable rate record and the deed price against the earlier receipts and the DAB amount.",
+    "exceptions": "A historical instalment requires its own reconciliation. The current purchase examples assume the standard DAB procedure throughout.",
+    "competent_authority": "General Directorate of Land Registry and Cadastre",
+    "required_documentation": "Certified bank receipt and the corresponding DAB or historical rate evidence",
+    "legal_basis": [
+      {
+        "source_id": "tkgm-guide",
+        "locator": "p. 6, instalment transactions, paragraph 3"
+      }
+    ],
+    "effective_from": null,
+    "effective_to": null,
+    "last_source_checked": "2026-12-28",
+    "legal_review_status": "review-completed",
+    "legal_review_date": null,
+    "reviewer_id": "Irmak Gürer Aksöz",
+    "review_scope": "legal and professional conduct",
+    "limitations": "This is a document rule, not a determination of the threshold applicable to a particular acquisition.",
+    "information_status": "research-note",
+    "supersedes_record_id": null,
+    "related_record_ids": [
+      "dab-payment"
+    ],
+    "website_record_url": "https://igalawfirm.com/en/legal-data-center/#citizenship-property-eligibility--dab-payment",
+    "rights_status": "CC-BY-4.0-IGA-original-only",
+    "dataset_version": "0.3.0"
+  }
+]
